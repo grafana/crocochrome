@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.4](https://github.com/grafana/crocochrome/compare/v0.14.3...v0.14.4) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* Update actions/setup-go action to v7.1.0 ([#632](https://github.com/grafana/crocochrome/issues/632)) ([f8054a4](https://github.com/grafana/crocochrome/commit/f8054a44f2b790452174eeb4afb90b2cdc4d1f2e))
+
 ## [0.14.3](https://github.com/grafana/crocochrome/compare/v0.14.2...v0.14.3) (2026-11-18)
 
 
