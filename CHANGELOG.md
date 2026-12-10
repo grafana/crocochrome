@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.14.5](https://github.com/grafana/crocochrome/compare/v0.14.4...v0.14.5) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* Update actions/setup-go digest to d8cbb80 ([#631](https://github.com/grafana/crocochrome/issues/631)) ([3ab3991](https://github.com/grafana/crocochrome/commit/3ab3991e56b10669d6eb2f96dc09f168ee84b882))
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.2.0 ([#633](https://github.com/grafana/crocochrome/issues/633)) ([bfeab96](https://github.com/grafana/crocochrome/commit/bfeab96a90aee97c381ebcd58c7bc95bd636643f))
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.2.1 ([#636](https://github.com/grafana/crocochrome/issues/636)) ([ddc77f7](https://github.com/grafana/crocochrome/commit/ddc77f74f79198023ebc09080bfa52cb91f7f082))
+
 ## [0.14.4](https://github.com/grafana/crocochrome/compare/v0.14.3...v0.14.4) (2026-12-01)
 
 
