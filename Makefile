@@ -29,7 +29,7 @@ ifneq ($(strip $(S)),)
 endif
 
 docker ?= docker
-buildtools_image ?= ghcr.io/grafana/grafana-build-tools:v2.2.1
+buildtools_image ?= ghcr.io/grafana/grafana-build-tools:v2.3.0
 image ?= test.local/crocochrome
 
 ifeq ($(strip $(LOCAL)),true)

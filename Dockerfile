@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM ghcr.io/grafana/grafana-build-tools:v2.2.1@sha256:be3dc3097624417d507867662e19ded22fb0cfa198607fa67a0c8b089a05e0ac AS buildtools
+FROM --platform=$BUILDPLATFORM ghcr.io/grafana/grafana-build-tools:v2.3.0@sha256:28eab6c2604c112727c208147ca9632871006e1a7e97fc64182a4b009eca0de6 AS buildtools
 WORKDIR /crocochrome
 
 COPY . .
